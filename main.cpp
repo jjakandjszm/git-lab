@@ -162,6 +162,7 @@ int main() {
         }
 
     } while (choice != 0);
+    cout << "Feature branch!" << endl;
 
     return 0;
 }
