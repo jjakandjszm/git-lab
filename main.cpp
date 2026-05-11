@@ -162,7 +162,7 @@ int main() {
         }
 
     } while (choice != 0);
-    cout << "Feature branch!" << endl;
+    cout << "Hello git" << endl;
 
     return 0;
 }
